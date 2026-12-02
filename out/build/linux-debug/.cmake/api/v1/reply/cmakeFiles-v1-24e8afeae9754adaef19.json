@@ -1,0 +1,287 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "/home/jlx/.vs/Chat1/include/server/*.h",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/include/server/db/db.h",
+				"/home/jlx/.vs/Chat1/include/server/model/friendmodel.h",
+				"/home/jlx/.vs/Chat1/include/server/model/offlinemessagemodel.h",
+				"/home/jlx/.vs/Chat1/include/server/public.h",
+				"/home/jlx/.vs/Chat1/include/server/redis/redis.h"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/home/jlx/.vs/Chat1/include/server/*.hpp",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/include/server/chatserver.hpp",
+				"/home/jlx/.vs/Chat1/include/server/chatservice.hpp",
+				"/home/jlx/.vs/Chat1/include/server/model/group.hpp",
+				"/home/jlx/.vs/Chat1/include/server/model/groupmodel.hpp",
+				"/home/jlx/.vs/Chat1/include/server/model/groupuser.hpp",
+				"/home/jlx/.vs/Chat1/include/server/model/user.hpp",
+				"/home/jlx/.vs/Chat1/include/server/model/usermodel.hpp"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/home/jlx/.vs/Chat1/src/server/*.cpp",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/src/server/chatserver.cpp",
+				"/home/jlx/.vs/Chat1/src/server/chatservice.cpp",
+				"/home/jlx/.vs/Chat1/src/server/db/db.cpp",
+				"/home/jlx/.vs/Chat1/src/server/main.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/friendmodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/groupmodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/offlinemessagemodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/usermodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/redis/redis.cpp"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/home/jlx/.vs/Chat1/src/server/db/*.cpp",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/src/server/db/db.cpp"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/home/jlx/.vs/Chat1/src/server/model/*.cpp",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/src/server/model/friendmodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/groupmodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/offlinemessagemodel.cpp",
+				"/home/jlx/.vs/Chat1/src/server/model/usermodel.cpp"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "/home/jlx/.vs/Chat1/src/server/redis/*.cpp",
+			"paths" : 
+			[
+				"/home/jlx/.vs/Chat1/src/server/redis/redis.cpp"
+			],
+			"recurse" : true
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "out/build/linux-debug/CMakeFiles/4.2.3/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "out/build/linux-debug/CMakeFiles/4.2.3/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "out/build/linux-debug/CMakeFiles/4.2.3/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Linker/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"path" : "src/CMakeLists.txt"
+		},
+		{
+			"path" : "src/server/CMakeLists.txt"
+		},
+		{
+			"path" : "src/client/CMakeLists.txt"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/home/jlx/.vs/Chat1/out/build/linux-debug",
+		"source" : "/home/jlx/.vs/Chat1"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}
